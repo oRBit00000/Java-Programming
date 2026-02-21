@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<moviearchive>
+    <movies>
+        <movie>
+            <title>Percy Jackson &amp; the Olympians: The Lightning Thief</title>
+            <genre>THRILLER</genre>
+            <publisheddate>2010-02-12</publisheddate>
+            <directors>
+                <director id="1">
+                    <firstname>Chris</firstname>
+                    <lastname>Columbus</lastname>
+                </director>
+            </directors>
+        </movie>
+        <movie>
+            <title>The Maze Runner</title>
+            <genre>ACTION</genre>
+            <publisheddate>2014-09-19</publisheddate>
+            <directors>
+                <director id="2">
+                    <firstname>Wes</firstname>
+                    <lastname>Ball</lastname>
+                </director>
+            </directors>
+        </movie>
+        <movie>
+            <title>Harry Potter And The Half-Blood Prince</title>
+            <genre>FANTASY</genre>
+            <publisheddate>2009-07-15</publisheddate>
+            <directors>
+                <director id="3">
+                    <firstname>David</firstname>
+                    <lastname>Yates</lastname>
+                </director>
+            </directors>
+        </movie>
+        <movie>
+            <title>The Fellowship of the Ring</title>
+            <genre>ACTION</genre>
+            <publisheddate>2001-12-19</publisheddate>
+            <directors>
+                <director id="4">
+                    <firstname>Peter</firstname>
+                    <lastname>Jackson</lastname>
+                </director>
+            </directors>
+        </movie>
+        <movie>
+            <title>Java</title>
+            <genre>ACTION</genre>
+            <publisheddate>2025-07-02</publisheddate>
+            <directors>
+                <director id="5">
+                    <firstname>Daniel</firstname>
+                    <lastname>Bele</lastname>
+                </director>
+            </directors>
+        </movie>
+        <movie>
+            <title>Police launch criminal investigation into two Glastonbury performances</title>
+            <genre>THRILLER</genre>
+            <publisheddate>2004-09-29</publisheddate>
+            <directors>
+                <director id="5">
+                    <firstname>Daniel</firstname>
+                    <lastname>Bele</lastname>
+                </director>
+            </directors>
+        </movie>
+        <movie>
+            <title>Concerns for player safety as Women's Euros kick off</title>
+            <genre>ADVENTURE</genre>
+            <publisheddate>2025-07-02</publisheddate>
+            <directors>
+                <director id="4">
+                    <firstname>Peter</firstname>
+                    <lastname>Jackson</lastname>
+                </director>
+            </directors>
+        </movie>
+    </movies>
+</moviearchive>
